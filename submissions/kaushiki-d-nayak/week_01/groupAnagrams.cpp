@@ -1,6 +1,8 @@
 // Problem: Group Anagrams
 // Link: https://leetcode.com/problems/group-anagrams/
-// Approach: We sort each word and use it as a key in the map Words with the same letters get grouped together Finally, we add each group to ans and return it.
+// Approach: We sort each word and use it as a key in the map Words with the same letters get grouped together Finally, we add each group to ans and return it
+// Time Complexity: O(n * k log k)
+// Space Complexity: O(n * k)
 
 #include <vector>
 #include <string>

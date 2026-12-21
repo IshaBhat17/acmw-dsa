@@ -1,6 +1,9 @@
 // Problem: Valid Anagram
 // Link: https://leetcode.com/problems/valid-anagram/
-// Approach: First, we check if both strings have the same length Then we count each character in s, We go through t and decrease the count for each character if a character is missing, we return false... else we return true.
+// Approach: First, we check if both strings have the same length Then we count each character in s, We go through t and decrease the count for each character if a character is missing, we return false... else we return true
+// Time Complexity: O(n)
+// Space Complexity: O(1)
+
 
 #include <string>
 #include <vector>
