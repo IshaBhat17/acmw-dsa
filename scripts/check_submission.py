@@ -29,7 +29,7 @@ def maintainers(root: Path) -> set:
 
 def changed_files(base: str) -> list:
     out = subprocess.run(
-        ["git", "diff", "--name-only", base, "HEAD"],
+        ["git", "diff", "--name-only", f"{base}...HEAD"],
         capture_output=True, text=True, check=True,
     ).stdout
     return [l.strip() for l in out.splitlines() if l.strip()]
