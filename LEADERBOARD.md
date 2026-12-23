@@ -12,4 +12,5 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 6 | [@jeanne-22](https://github.com/jeanne-22) | 0 | 0 | 0 |
 | 7 | [@nabamd](https://github.com/nabamd) | 0 | 0 | 0 |
 | 8 | [@saach-ii](https://github.com/saach-ii) | 0 | 0 | 0 |
-| 9 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
+| 9 | [@ShivangiShrei](https://github.com/ShivangiShrei) | 0 | 0 | 0 |
+| 10 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
