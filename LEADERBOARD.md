@@ -16,6 +16,7 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 10 | [@nabamd](https://github.com/nabamd) | 0 | 0 | 0 |
 | 11 | [@saach-ii](https://github.com/saach-ii) | 0 | 0 | 0 |
 | 12 | [@ShivangiShrei](https://github.com/ShivangiShrei) | 0 | 0 | 0 |
-| 13 | [@twishaa2312](https://github.com/twishaa2312) | 0 | 0 | 0 |
-| 14 | [@VaniaJain](https://github.com/VaniaJain) | 0 | 0 | 0 |
-| 15 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
+| 13 | [@tapasya2712](https://github.com/tapasya2712) | 0 | 0 | 0 |
+| 14 | [@twishaa2312](https://github.com/twishaa2312) | 0 | 0 | 0 |
+| 15 | [@VaniaJain](https://github.com/VaniaJain) | 0 | 0 | 0 |
+| 16 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
