@@ -1,0 +1,27 @@
+// Problem: Fizz Buzz
+// Link: https://leetcode.com/problems/fizz-buzz/
+// Approach: Loop from 1 to n and check divisibility by 15, 3, and 5.
+// Time: O(n), Space: O(n)
+import java.util.ArrayList;
+import java.util.List;
+
+class Solution {
+    public List<String> fizzBuzz(int n) {
+
+        List<String> result = new ArrayList<>();
+
+        for (int i = 1; i <= n; i++) {
+            if (i % 3 == 0 && i % 5 == 0) {
+                result.add("FizzBuzz");
+            } else if (i % 3 == 0) {
+                result.add("Fizz");
+            } else if (i % 5 == 0) {
+                result.add("Buzz");
+            } else {
+                result.add(String.valueOf(i));
+            }
+        }
+
+        return result;
+    }
+}
