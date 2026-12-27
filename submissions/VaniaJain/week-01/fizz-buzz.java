@@ -1,3 +1,8 @@
+// Problem: Fizz Buzz
+// Link: https://leetcode.com/problems/fizz-buzz/
+// Approach: loop 1..n, check divisibility by 15, 3, 5 in that order
+// Time: O(n)   Space: O(1)
+
 class Solution {
     public List<String> fizzBuzz(int n) {
         List<String> ans=new ArrayList<>(n);
