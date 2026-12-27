@@ -1,5 +1,5 @@
-//https://leetcode.com/problems/running-sum-of-1d-array/
-//runtime:1ms
+//https://leetcode.com/problems/max-consecutive-ones/
+//runtime:0ms
 class Solution {
 public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
