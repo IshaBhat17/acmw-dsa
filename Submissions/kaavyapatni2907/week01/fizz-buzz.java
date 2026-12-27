@@ -1,7 +1,6 @@
 // Problem: Fizz Buzz
 // Approach: Check divisibility by 3 and 5 using if-else.
-// Time Complexity: O(n)
-// Space Complexity: O(n)
+
 
 
 import java.util.*;
