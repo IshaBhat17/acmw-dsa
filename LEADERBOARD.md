@@ -10,16 +10,16 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 4 | [@sanjanasalian757-png](https://github.com/sanjanasalian757-png) | 1 | 6 | 1 |
 | 5 | [@Chitranayak007](https://github.com/Chitranayak007) | 1 | 5 | 1 |
 | 6 | [@IshaBhat17](https://github.com/IshaBhat17) | 1 | 5 | 1 |
-| 7 | [@trisha-ad09](https://github.com/trisha-ad09) | 1 | 5 | 1 |
-| 8 | [@AadyaSingh123](https://github.com/AadyaSingh123) | 0 | 0 | 0 |
-| 9 | [@Aanya2508](https://github.com/Aanya2508) | 0 | 0 | 0 |
-| 10 | [@akshathashenoy2007-bot](https://github.com/akshathashenoy2007-bot) | 0 | 0 | 0 |
-| 11 | [@allupatisaanvi](https://github.com/allupatisaanvi) | 0 | 0 | 0 |
-| 12 | [@ananya-shetty02](https://github.com/ananya-shetty02) | 0 | 0 | 0 |
-| 13 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
-| 14 | [@asmitachaki02-astrotech](https://github.com/asmitachaki02-astrotech) | 0 | 0 | 0 |
-| 15 | [@IshaBhat17 ](https://github.com/IshaBhat17 ) | 0 | 0 | 0 |
-| 16 | [@jayathiAravapalli](https://github.com/jayathiAravapalli) | 0 | 0 | 0 |
+| 7 | [@jayathiAravapalli](https://github.com/jayathiAravapalli) | 1 | 5 | 1 |
+| 8 | [@trisha-ad09](https://github.com/trisha-ad09) | 1 | 5 | 1 |
+| 9 | [@AadyaSingh123](https://github.com/AadyaSingh123) | 0 | 0 | 0 |
+| 10 | [@Aanya2508](https://github.com/Aanya2508) | 0 | 0 | 0 |
+| 11 | [@akshathashenoy2007-bot](https://github.com/akshathashenoy2007-bot) | 0 | 0 | 0 |
+| 12 | [@allupatisaanvi](https://github.com/allupatisaanvi) | 0 | 0 | 0 |
+| 13 | [@ananya-shetty02](https://github.com/ananya-shetty02) | 0 | 0 | 0 |
+| 14 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
+| 15 | [@asmitachaki02-astrotech](https://github.com/asmitachaki02-astrotech) | 0 | 0 | 0 |
+| 16 | [@IshaBhat17 ](https://github.com/IshaBhat17 ) | 0 | 0 | 0 |
 | 17 | [@jeanne-22](https://github.com/jeanne-22) | 0 | 0 | 0 |
 | 18 | [@kaushiki-d-nayak](https://github.com/kaushiki-d-nayak) | 0 | 0 | 0 |
 | 19 | [@kshamya-b](https://github.com/kshamya-b) | 0 | 0 | 0 |
