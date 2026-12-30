@@ -29,4 +29,5 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 23 | [@Sadhanayadav30](https://github.com/Sadhanayadav30) | 0 | 0 | 0 |
 | 24 | [@ShivangiShrei](https://github.com/ShivangiShrei) | 0 | 0 | 0 |
 | 25 | [@twishaa2312](https://github.com/twishaa2312) | 0 | 0 | 0 |
-| 26 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
+| 26 | [@vaishnavisinha01](https://github.com/vaishnavisinha01) | 0 | 0 | 0 |
+| 27 | [@vasavisalvankar-beep](https://github.com/vasavisalvankar-beep) | 0 | 0 | 0 |
