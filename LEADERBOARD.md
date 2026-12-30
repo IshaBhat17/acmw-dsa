@@ -7,9 +7,9 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 🥇 | [@DR-1300](https://github.com/DR-1300) | 1 | 10 | 1 |
 | 🥈 | [@deepthidongre](https://github.com/deepthidongre) | 1 | 9 | 1 |
 | 🥉 | [@VaniaJain](https://github.com/VaniaJain) | 1 | 7 | 1 |
-| 4 | [@Chitranayak007](https://github.com/Chitranayak007) | 1 | 5 | 1 |
-| 5 | [@IshaBhat17](https://github.com/IshaBhat17) | 1 | 5 | 1 |
-| 6 | [@sanjanasalian757-png](https://github.com/sanjanasalian757-png) | 0 | 6 | 0 |
+| 4 | [@sanjanasalian757-png](https://github.com/sanjanasalian757-png) | 1 | 6 | 1 |
+| 5 | [@Chitranayak007](https://github.com/Chitranayak007) | 1 | 5 | 1 |
+| 6 | [@IshaBhat17](https://github.com/IshaBhat17) | 1 | 5 | 1 |
 | 7 | [@AadyaSingh123](https://github.com/AadyaSingh123) | 0 | 0 | 0 |
 | 8 | [@Aanya2508](https://github.com/Aanya2508) | 0 | 0 | 0 |
 | 9 | [@akshathashenoy2007-bot](https://github.com/akshathashenoy2007-bot) | 0 | 0 | 0 |
