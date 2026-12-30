@@ -1,6 +1,6 @@
 # Week 2: Big-O & Recursion
 
-**Roadmap section:** 2 · **Deadline:** Sunday 11:59 PM IST
+**Roadmap section:** 2 · **Deadline:** Sunday 11:59 PM
 
 ## Learn
 
